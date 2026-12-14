@@ -79,7 +79,7 @@ We are not obligated to provide every future feature to every entitlement unless
 
 ## 9. Support
 
-Support information is available at the [Support page](support.html). Published response targets are targets for an initial response, not guaranteed resolution times.
+Support information is available at the [Support](https://polymath-cmd.github.io/support.html). Published response targets are targets for an initial response, not guaranteed resolution times.
 
 ## 10. Term and termination
 

@@ -1,5 +1,5 @@
 # Firestore Rules Workbench
-
+[Installation](installation.html) · [Privacy](privacy.html) · [Support](support.html) · [EULA](eula.html)
 **See who gains or loses access when your Cloud Firestore Security Rules change.**
 
 Firestore Rules Workbench is a proprietary JetBrains plugin and command-line tool for developers who need to compare the authorization behaviour of two Firestore Security Rules versions before deployment.

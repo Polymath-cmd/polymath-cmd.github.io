@@ -9,6 +9,10 @@ This End User Licence Agreement (“Agreement”) is between **BADR KOTBI**, ope
 
 By installing, accessing, or using Firestore Rules Workbench (the “Product”), you agree to this Agreement. If you use the Product on behalf of an organisation, you represent that you have authority to bind that organisation. If you do not agree, do not install or use the Product.
 
+Notice : 
+
+JetBrains is not a party to this Agreement and has no obligations or liability under this Agreement. Any purchase, resale, payment processing, or licence administration performed by JetBrains does not make JetBrains the licensor of the Product.
+
 ## 1. Product and licence types
 
 The Product is proprietary software provided as a JetBrains plugin with bundled runner components and command-line capabilities. Source code is not provided.

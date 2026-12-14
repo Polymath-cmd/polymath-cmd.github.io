@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Last updated: 14 December 2026**
-
+[Installation](https://polymath-cmd.github.io/installation.html) · [Privacy](https://polymath-cmd.github.io/privacy.html) · [Support](https://polymath-cmd.github.io/support.html) · [EULA](https://polymath-cmd.github.io/eula.html)
 This policy explains how **Firestore Rules Workbench**, provided by **BADR KOTBI**, operating as **Polymath Labs** (“we”, “us”, “our”), handles information.
 
 ## Summary

@@ -74,5 +74,5 @@ Firestore Rules Workbench is developed by **Polymath Labs**. It is an independen
 
 ## Need help?
 
-Visit Support for setup help, troubleshooting, and safe bug-reporting instructions.
+Visit [Support](https://polymath-cmd.github.io/support.html) for setup help, troubleshooting, and safe bug-reporting instructions.
 

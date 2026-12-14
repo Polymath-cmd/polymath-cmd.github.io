@@ -1,5 +1,7 @@
 # Firestore Rules Workbench
 [Installation](https://polymath-cmd.github.io/installation.html) · [Privacy](https://polymath-cmd.github.io/privacy.html) · [Support](https://polymath-cmd.github.io/support.html) · [EULA](https://polymath-cmd.github.io/eula.html)
+
+
 **See who gains or loses access when your Cloud Firestore Security Rules change.**
 
 Firestore Rules Workbench is a proprietary JetBrains plugin and command-line tool for developers who need to compare the authorization behaviour of two Firestore Security Rules versions before deployment.

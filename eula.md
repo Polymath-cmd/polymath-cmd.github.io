@@ -1,6 +1,7 @@
 # End User Licence Agreement
 
-[Home](index.html) · [Installation](installation.html) · [Privacy](privacy.html) · [Support](support.html) · [EULA](eula.html)
+[Installation](https://polymath-cmd.github.io/installation.html) · [Privacy](https://polymath-cmd.github.io/privacy.html) · [Support](https://polymath-cmd.github.io/support.html) · [EULA](https://polymath-cmd.github.io/eula.html)
+
 
 **Effective date: 14 December 2026**
 

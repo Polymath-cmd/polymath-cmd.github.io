@@ -43,6 +43,10 @@ JetBrains processes downloads, purchases, subscriptions, trials, and licence ent
 
 We may receive transaction or licence-administration information made available to vendors by JetBrains. JetBrains' handling of information is governed by its own agreements and privacy documentation. Do not send payment-card details to us through support.
 
+## Voluntary diagnostic reports: 
+
+If an uncaught exception or IDE freeze occurs, your JetBrains IDE may offer to send a diagnostic report to JetBrains Marketplace for the plugin vendor. You can review the report and choose whether to submit it unless you have separately enabled automatic JetBrains error reporting. Reports may contain technical details such as IDE and plugin versions, operating-system information, stack traces, thread dumps, and file paths. Do not include secrets or customer data in report comments. JetBrains processes these reports under its own privacy terms.
+
 ## Website hosting
 
 This documentation website is hosted using GitHub Pages. When you visit it, GitHub may process technical request information such as IP addresses, browser information, and server logs under its own privacy terms.

@@ -45,7 +45,7 @@ We may receive transaction or licence-administration information made available 
 
 ## Voluntary diagnostic reports: 
 
-If an uncaught exception or IDE freeze occurs, your JetBrains IDE may offer to send a diagnostic report to JetBrains Marketplace for the plugin vendor. You can review the report and choose whether to submit it unless you have separately enabled automatic JetBrains error reporting. Reports may contain technical details such as IDE and plugin versions, operating-system information, stack traces, thread dumps, and file paths. Do not include secrets or customer data in report comments. JetBrains processes these reports under its own privacy terms.
+he plugin uses JetBrains Marketplace's official error-reporting mechanism for uncaught plugin exceptions and IDE freezes attributed to the plugin. If such an error occurs, your IDE may allow you to review the technical report and choose whether to submit it to JetBrains Marketplace for the plugin vendor. If you have enabled JetBrains' automatic error-reporting setting, eligible reports may be sent automatically. Reports may include technical details such as IDE and plugin versions, operating-system information, stack traces, thread dumps, and local file paths. JetBrains processes these reports under its own privacy terms.
 
 ## Website hosting
 
